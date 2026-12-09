@@ -1,520 +1,316 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
-  <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
-  <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
-
-  <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
-  <!-- Additional SEO -->
-  <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
-  <!-- Preconnect for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
-
-
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
-  <!-- Favicon and App Icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
-  <!-- Critical CSS - Load synchronously -->
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-  
-  <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
-  
-  <!-- Fonts - Optimized loading -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Defer non-critical JavaScript -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
-  <script defer src="static/js/index.js"></script>
-  
-  <!-- Structured Data for Academic Papers -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "headline": "PAPER_TITLE",
-    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
-    "author": [
-      {
-        "@type": "Person",
-        "name": "FIRST_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "SECOND_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      }
-    ],
-    "datePublished": "2024-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
-    },
-    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
-    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
-    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
-    "abstract": "FULL_ABSTRACT_TEXT_HERE",
-    "citation": "BIBTEX_CITATION_HERE",
-    "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "RESEARCH_AREA_1"
-      },
-      {
-        "@type": "Thing", 
-        "name": "RESEARCH_AREA_2"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs</title>
+<meta name="description" content="ABC (Attention Balancing and Cross-Modal Correction) is a training-free decoding framework that mitigates visual dominance and cross-modal hallucination in audio-visual LLMs.">
+<meta property="og:title" content="When Seeing Overrides Hearing (ABC)">
+<meta property="og:description" content="Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs">
+<meta property="og:image" content="static/images/method.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="static/images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-
-  <!-- Scroll to Top Button -->
-  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
+<header class="hero">
+  <div class="container">
+    <p class="venue">AAAI 2027</p>
+    <h1 class="title">When Seeing Overrides Hearing</h1>
+    <p class="subtitle">Mitigating Visual Dominance and Cross&#8209;Modal Hallucination in Audio&#8209;Visual LLMs</p>
+    <p class="authors">
+      <!-- TODO: add a personal page link for Jung-Yeon Lee if you have one (turn the span into <a href="..." target="_blank" rel="noopener">) -->
+      <span class="name">Jung-Yeon Lee<sup class="mark">1</sup></span>
+      <a href="https://vgi.korea.ac.kr/html/members.html" target="_blank" rel="noopener">Jae-Ho Lee<sup class="mark">2</sup></a>
+      <a href="https://vgi.korea.ac.kr/html/members.html" target="_blank" rel="noopener">Gyeong-Moon Park<sup class="mark">2,†</sup></a>
+    </p>
+    <p class="affiliation">
+      <span class="aff"><sup>1</sup>Inha University</span>
+      <span class="aff"><sup>2</sup><a href="https://vgi.korea.ac.kr/" target="_blank" rel="noopener">VGI LAB</a>, Korea University</span>
+    </p>
+    <p class="corr-note"><sup>†</sup>Corresponding author</p>
+    <nav class="links">
+      <!-- TODO: when the paper is online, replace this span with
+           <a class="btn" href="PAPER_PDF_URL" target="_blank" rel="noopener"> (same icon) Paper</a> -->
+      <span class="btn btn-soon" title="Coming soon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 2v5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 13h6M9 17h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        Paper <small>(soon)</small>
+      </span>
+      <!-- TODO: when the arXiv version is out, replace this span with
+           <a class="btn" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" rel="noopener"> (same icon) arXiv</a> -->
+      <span class="btn btn-soon" title="Coming soon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20 L12 4 L19 20 M8 14h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        arXiv <small>(soon)</small>
+      </span>
+      <a class="btn" href="https://github.com/KU-VGI/ABC" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 6.8 9.7.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7 1 .7 1.9v2.9c0 .3.2.6.7.5 4-1.3 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z" fill="currentColor"/></svg>
+        Code
+      </a>
+    </nav>
   </div>
+</header>
 
-  <main id="main-content">
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
+<main>
+  <!-- Overview (main figure = method) -->
+  <section class="container">
+    <figure class="fig card">
+      <img src="static/images/method.png" alt="Overview of ABC: Inter-Modality Attention Balancing shifts visual keys, and Selective Cross-Modal Correction combines restoration and suppression terms from the audio-visual, modality-specific, and text-only branches.">
+      <figcaption>
+        <span class="figno">Overview</span>
+        <strong>Overview of ABC.</strong> Given visual, audio, and textual inputs, Inter-Modality Attention Balancing (IAB)
+        shifts visual key representations to reduce visual-audio attention imbalance. Selective Cross-Modal Correction (SCMC)
+        then combines restoration and suppression terms computed from the audio-visual, modality-specific, and text-only
+        branches. Each modality correction is weighted by instruction-conditioned relevance <i>w<sub>M</sub></i> and branch
+        confidence <i>r<sub>M</sub></i>. In the illustrated example, ABC suppresses visually induced interference and correctly
+        predicts the audio event &ldquo;Clapping.&rdquo;
+      </figcaption>
+    </figure>
+  </section>
 
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
+  <!-- Abstract -->
+  <section class="container">
+    <div class="sec-head">
+      <p class="eyebrow">Abstract</p>
+      <h2>A training-free decoding framework that stops vision from overriding sound</h2>
     </div>
-  </div>
-</section>
+    <p class="abstract">
+      Audio-Visual Large Language Models (AV-LLMs) have achieved strong performance across diverse audio-visual understanding
+      tasks, yet remain prone to cross-modal hallucinations, where one modality improperly influences predictions about another
+      and leads to incorrect outputs. Recent methods based on contrastive decoding mitigate such hallucinations by comparing
+      predictions from multiple modality-specific branches. However, our empirical analysis shows that two limitations remain
+      insufficiently addressed: modality attention imbalance and decoding-stage interference from the modality irrelevant to the
+      user instruction. To address these limitations, we propose <strong>ABC</strong> (<strong>A</strong>ttention
+      <strong>B</strong>alancing and <strong>C</strong>ross-Modal Correction), a training-free decoding framework for AV-LLMs.
+      ABC consists of two components. <strong>Inter-Modality Attention Balancing (IAB)</strong> reduces visual-audio attention
+      imbalance by intervening in visual key representations, while <strong>Selective Cross-Modal Correction (SCMC)</strong>
+      uses instruction-conditioned modality relevance and branch confidence to restore target-modality evidence and suppress
+      non-target-modality interference during decoding. Extensive experiments on MMA-Bench and AVHBench with VideoLLaMA2-AV and
+      video-SALMONN2+ demonstrate that ABC consistently outperforms state-of-the-art methods. Averaged across the evaluated
+      settings, ABC improves the corresponding base models by 10.69 and 2.38 percentage points, respectively.
+    </p>
+  </section>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
+  <!-- Motivation -->
+  <section class="container">
+    <div class="sec-head">
+      <p class="eyebrow">Motivation</p>
+      <h2>AV-LLMs look more than they listen</h2>
     </div>
-  </div>
-</section>
-<!-- End teaser video -->
+    <p class="finding"><strong>Cross-modal hallucination.</strong> A base AV-LLM can invent a sound from what it sees
+      (&ldquo;the red leather seat creaks&rdquo;). An existing contrastive decoding method removes the visual error but keeps
+      this cross-modal one.</p>
+    <figure class="fig card">
+      <img class="narrow" src="static/images/teaser.png" alt="Captions from the base model, an existing method, and ABC for a video of a dachshund in a car with dog whining and a man speaking.">
+      <figcaption>
+        <span class="figno">Figure 1</span>
+        <strong>Uni-modal and cross-modal hallucinations in VideoLLaMA2-AV.</strong> The base model hallucinates a visual
+        attribute and infers an unsupported sound event from visual cues. The existing method removes the visual hallucination
+        but retains the cross-modal one, whereas ABC mitigates both hallucination types and generates a description consistent
+        with the audio-visual input.
+      </figcaption>
+    </figure>
+    <br>
+    <p class="finding"><strong>Visual dominance.</strong> On misaligned MMA-Bench samples, the model gives more
+      video-related answers than audio-related ones even when the question asks about audio, and its attention to video tokens
+      exceeds its attention to audio tokens, with the gap widening in deeper layers.</p>
+    <figure class="fig card">
+      <img class="narrower" src="static/images/motivation.png" alt="(a) Answer distribution: video-related answers dominate for both visual and audio prompts. (b) Video-to-audio attention ratio per layer rises above 1 in deeper layers.">
+      <figcaption>
+        <span class="figno">Figure 2</span>
+        <strong>Visual attention imbalance and answer bias in AV-LLMs on misaligned MMA-Bench samples.</strong> (a) The model
+        produces more video- than audio-related answers, regardless of the target modality. (b) Visual attention consistently
+        exceeds audio attention, with the gap widening in deeper layers.
+      </figcaption>
+    </figure>
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
-          </p>
-        </div>
-      </div>
+  <!-- Method -->
+  <section class="container">
+    <div class="sec-head">
+      <p class="eyebrow">Method</p>
+      <h2>Balance the attention, then correct the decoding</h2>
     </div>
-  </div>
-</section>
-<!-- End paper abstract -->
-
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
+    <div class="components">
+      <div class="card component">
+        <span class="tag">STEP 1 &middot; IAB</span>
+        <h4>Inter-Modality Attention Balancing</h4>
+        <p>IAB shifts every visual key toward the mean audio key in selected layers. The same shift is added to all visual
+          keys, so attention moves from video toward audio while the ordering among visual tokens stays the same.</p>
+        <div class="eq"><i>K</i>&prime;<sub><i>V</i></sub> = <i>K<sub>V</sub></i> + <i>&gamma;</i> (<i>K&#772;<sub>A</sub></i> &minus; <i>K&#772;<sub>V</sub></i>)</div>
       </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
-
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End youtube video -->
-
-
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
-
-
-
-
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+      <div class="card component">
+        <span class="tag">STEP 2 &middot; SCMC</span>
+        <h4>Selective Cross-Modal Correction</h4>
+        <p>SCMC compares the audio-visual, video-only, audio-only, and text-only branches. It restores evidence from the
+          modality the instruction asks about (&Delta;<sup>+</sup>) and suppresses interference from the other one
+          (&Delta;<sup>&minus;</sup>). Each correction is scaled by the modality's relevance <i>w<sub>M</sub></i> and the
+          branch's confidence <i>r<sub>M</sub></i>.</p>
+        <div class="eq">logit<sub>SCMC</sub> = logit<sub><i>vaq</i></sub> + &Sigma;<sub><i>M</i></sub> <i>w<sub>M</sub> r<sub>M</sub></i> (<i>&lambda;</i><sub>res</sub>&Delta;<sup>+</sup><sub><i>M</i></sub> &minus; <i>&lambda;</i><sub>sup</sub>&Delta;<sup>&minus;</sup><sub><i>M</i></sub>)</div>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
-}</code></pre>
+  <!-- Results -->
+  <section class="container">
+    <div class="sec-head">
+      <p class="eyebrow">Results</p>
+      <h2>Best results on both benchmarks with two AV-LLM backbones</h2>
     </div>
-</section>
-<!--End BibTex citation -->
+    <p class="finding">ABC achieves the best score in every setting of MMA-Bench and AVHBench with both VideoLLaMA2-AV and
+      video-SALMONN2+, without any training. Averaged across the evaluated settings, it improves the base models by
+      <strong>10.69</strong> and <strong>2.38</strong> percentage points, respectively.</p>
+    <div class="card table-card">
+      <div class="table-wrap">
+        <table class="results">
+          <thead>
+            <tr>
+              <th rowspan="3" class="left bottom">Backbone</th>
+              <th rowspan="3" class="left bottom">Method</th>
+              <th colspan="4" class="grp">MMA-Bench</th>
+              <th colspan="3" class="grp">AVHBench</th>
+            </tr>
+            <tr>
+              <th colspan="2" class="grp sub">Visual Prompt</th>
+              <th colspan="2" class="grp sub">Audio Prompt</th>
+              <th rowspan="2" class="sub bottom">V&rarr;A</th>
+              <th rowspan="2" class="sub bottom">A&rarr;V</th>
+              <th rowspan="2" class="sub bottom">A-V Cap.</th>
+            </tr>
+            <tr>
+              <th class="sub">Align</th><th class="sub">Misalign</th>
+              <th class="sub">Align</th><th class="sub">Misalign</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="base"><td rowspan="4" class="left backbone">VideoLLaMA2-AV</td><td class="method">Base</td><td>67.63</td><td>45.86</td><td>40.75</td><td>22.15</td><td>79.00</td><td>79.23</td><td>4.05</td></tr>
+            <tr><td class="method">AVCD</td><td>69.36</td><td>44.97</td><td>41.76</td><td>21.03</td><td>78.30</td><td class="second">80.19</td><td>3.84</td></tr>
+            <tr><td class="method">MAD</td><td class="second">72.83</td><td class="second">61.97</td><td class="second">47.25</td><td class="second">29.08</td><td class="second">80.26</td><td>79.23</td><td class="second">4.26</td></tr>
+            <tr class="ours last"><td class="method">ABC (Ours)</td><td>81.94</td><td>63.58</td><td>47.83</td><td>35.76</td><td>82.14</td><td>80.19</td><td>4.43</td></tr>
+            <tr class="base"><td rowspan="4" class="left backbone">video-SALMONN2+</td><td class="method">Base</td><td>69.08</td><td>59.38</td><td>53.47</td><td>15.67</td><td>68.25</td><td class="second">75.70</td><td class="second">5.09</td></tr>
+            <tr><td class="method">AVCD</td><td>69.08</td><td>61.15</td><td class="second">53.58</td><td>15.89</td><td>68.08</td><td>71.13</td><td>4.89</td></tr>
+            <tr><td class="method">MAD</td><td class="second">81.83</td><td class="second">72.84</td><td>52.60</td><td class="second">18.76</td><td class="second">74.98</td><td>75.53</td><td>5.00</td></tr>
+            <tr class="ours"><td class="method">ABC (Ours)</td><td>82.51</td><td>74.61</td><td>54.05</td><td>19.21</td><td>75.07</td><td>78.26</td><td>5.48</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption"><span class="figno">Table 1</span><strong>Comparison with state-of-the-art hallucination mitigation
+        methods</strong> across different AV-LLM backbones on MMA-Bench and AVHBench. The best results are in bold (ABC, shaded)
+        and the second-best are underlined.</p>
+    </div>
 
+    <h3>Both components are needed</h3>
+    <p class="finding">IAB alone and SCMC alone each improve the base model, and combining them gives the best result in all
+      four MMA-Bench settings.</p>
+    <div class="card table-card">
+      <div class="table-wrap">
+        <table class="results small">
+          <thead>
+            <tr>
+              <th rowspan="2" class="left bottom">Method</th>
+              <th colspan="2" class="grp">Component</th>
+              <th colspan="2" class="grp">Visual Prompt</th>
+              <th colspan="2" class="grp">Audio Prompt</th>
+            </tr>
+            <tr>
+              <th class="sub">IAB</th><th class="sub">SCMC</th>
+              <th class="sub">Align</th><th class="sub">Misalign</th>
+              <th class="sub">Align</th><th class="sub">Misalign</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="base"><td class="method left">Base</td><td></td><td></td><td>67.63</td><td>45.86</td><td>40.75</td><td>22.15</td></tr>
+            <tr><td class="method left">w/ IAB</td><td class="chk">&#10003;</td><td></td><td>74.86</td><td>51.23</td><td>45.52</td><td>29.53</td></tr>
+            <tr><td class="method left">w/ SCMC</td><td></td><td class="chk">&#10003;</td><td>71.24</td><td>56.29</td><td>43.35</td><td>31.57</td></tr>
+            <tr class="ours"><td class="method left">ABC (Ours)</td><td class="chk">&#10003;</td><td class="chk">&#10003;</td><td>81.94</td><td>63.58</td><td>47.83</td><td>35.76</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption"><span class="figno">Table 2</span><strong>Ablation study on MMA-Bench</strong> evaluating the
+        individual and combined contributions of IAB and SCMC with VideoLLaMA2-AV. The best results are in bold.</p>
+    </div>
+  </section>
 
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
+  <!-- Examples -->
+  <section class="container">
+    <div class="sec-head">
+      <p class="eyebrow">Examples</p>
+      <h2>Qualitative comparison on AVHBench</h2>
+    </div>
+    <figure class="fig card">
+      <div class="fig-row">
+        <div>
+          <img src="static/images/qual_a.png" alt="Free-form audio-visual captioning of a man swimming while blowing a whistle: baselines say eating or speaking, ABC says whistling and swimming.">
+          <p class="subcap">(a) Free-form audio-visual captioning</p>
+        </div>
+        <div>
+          <img src="static/images/qual_b.png" alt="Cross-modal yes/no questions: baselines answer Yes to a silent guitar and an unseen man; ABC answers No to both.">
+          <p class="subcap">(b) Cross-modal question answering</p>
         </div>
       </div>
+      <figcaption>
+        <span class="figno">Figure 3</span>
+        <strong>Qualitative comparison on AVHBench using VideoLLaMA2-AV.</strong> (a) Free-form audio-visual captioning and
+        (b) cross-modal QA under visual-to-audio and audio-to-visual interference. ABC avoids unsupported details and resolves
+        conflicting cross-modal cues. Hallucinated and correct outputs are highlighted in red and green, respectively.
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- News -->
+  <section class="container">
+    <div class="news">
+      <p class="eyebrow">News</p>
+      <ul class="news-list">
+        <!-- TODO: check dates -->
+        <li><time datetime="2026-12">Dec 2026</time><span><span class="emo" aria-hidden="true">📦</span>Code released on <a href="https://github.com/KU-VGI/ABC" target="_blank" rel="noopener">GitHub</a>.</span></li>
+        <li><time datetime="2026">2026</time><span><span class="emo" aria-hidden="true">🎉</span>ABC is accepted to AAAI 2027.</span></li>
+      </ul>
     </div>
-  </div>
+  </section>
+
+  <!-- BibTeX -->
+  <section class="container">
+    <div class="sec-head">
+      <p class="eyebrow">Citation</p>
+      <h2>BibTeX</h2>
+    </div>
+    <div class="bib">
+      <button class="copy" type="button" data-copy="bibtex" aria-label="Copy BibTeX">Copy</button>
+<pre id="bibtex">@inproceedings{lee2027abc,
+  title     = {When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs},
+  author    = {Lee, Jung-Yeon and Lee, Jae-Ho and Park, Gyeong-Moon},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}</pre>
+    </div>
+  </section>
+</main>
+
+<footer class="container">
+  <a class="lab" href="https://vgi.korea.ac.kr/" target="_blank" rel="noopener">
+    <img src="static/images/vgi_logo.png" alt="VGI LAB logo" width="44" height="44">
+    <span class="lab-name">VGI LAB</span>
+    <span class="lab-univ">Korea University</span>
+  </a>
 </footer>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+<script>
+  document.querySelector('.copy')?.addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    const el = document.getElementById(btn.dataset.copy);
+    try {
+      await navigator.clipboard.writeText(el.innerText);
+      btn.textContent = 'Copied';
+    } catch (_) {
+      const r = document.createRange(); r.selectNodeContents(el);
+      const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selected';
+    }
+    setTimeout(() => { btn.textContent = 'Copy'; }, 1600);
+  });
+</script>
+</body>
+</html>
