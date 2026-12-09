@@ -47,7 +47,13 @@
     .table-caption { font-size: 0.95rem; color: #4a4a4a; margin-top: 0.75rem; text-align: justify; }
     .component-box { border-left: 4px solid #2563eb; padding: 0.25rem 0 0.25rem 1rem; margin-bottom: 1.25rem; }
     .eq { overflow-x: auto; overflow-y: hidden; margin: 0.25rem 0 0.75rem; }
-    #bibtex-code { white-space: pre-wrap; word-break: break-word; }
+    .lab-footer { padding: 3.5rem 1.5rem 4.5rem; text-align: center; }
+    .lab-footer .lab { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; color: #17171c; }
+    .lab-footer .lab img { width: 44px; height: 44px; transition: transform .2s; }
+    .lab-footer .lab:hover img { transform: translateY(-2px); }
+    .lab-footer .lab-name { font-size: 15px; font-weight: 700; letter-spacing: .12em; }
+    .lab-footer .lab-univ { margin-top: -8px; font-size: 13.5px; color: #6e6e78; }
+    .lab-footer .lab:hover .lab-name { color: #2563eb; }
     @media (max-width: 768px) { .figure-img.is-80, .figure-img.is-65 { max-width: 100%; } }
   </style>
 </head>
@@ -315,40 +321,12 @@
 
   </main>
 
-  <!-- BibTeX -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <pre id="bibtex-code"><code>@inproceedings{lee2027abc,
-  title     = {When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs},
-  author    = {Lee, Jung-Yeon and Lee, Jae-Ho and Park, Gyeong-Moon},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
-}</code></pre>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content">
-            <p>
-              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
-              which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-              This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-              Commons Attribution-ShareAlike 4.0 International License</a>.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
+  <footer class="lab-footer">
+    <a class="lab" href="https://vgi.korea.ac.kr/" target="_blank" rel="noopener">
+      <img src="static/images/vgi_logo.png" alt="VGI LAB logo" width="44" height="44">
+      <span class="lab-name">VGI LAB</span>
+      <span class="lab-univ">Korea University</span>
+    </a>
   </footer>
 
 </body>
