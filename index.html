@@ -204,18 +204,10 @@
           <div class="eq">\[ \mathbf{K}^{(l)\prime}_{V} = \mathbf{K}^{(l)}_{V} + \gamma\,\Delta\mathbf{K}^{(l)}, \qquad (6) \]</div>
         </div>
         <div class="component-box">
-          <p><b>Selective Cross-Modal Correction (SCMC).</b> SCMC separately restores target-modality evidence and suppresses
-            non-target-modality influence with the restoration and suppression terms:</p>
-          <div class="eq">\[ \Delta^{+}_{M}(y_t) = \max\left(0,\, \delta^{\mathrm{target}}_{M}(y_t)\right), \qquad (7) \]</div>
-          <div class="eq">\[ \Delta^{-}_{M}(y_t) = \max\left(0,\, \delta^{\text{non-target}}_{M}(y_t)\right). \qquad (8) \]</div>
-          <p>The correction strength combines instruction-conditioned modality relevance \(w_M\) with branch confidence
-            \(r_M\). Let \(\ell^{[1]}_{M} \ge \ell^{[2]}_{M}\) be the two largest next-token logits of the modality-specific
-            branch. The prediction margin is mapped to a confidence factor, where \(\tau\) is the confidence threshold, \(k\)
-            controls the transition sharpness, and \(\sigma(\cdot)\) is the sigmoid function:</p>
-          <div class="eq">\[ z_M = \ell^{[1]}_{M} - \ell^{[2]}_{M}. \qquad (9) \]</div>
-          <div class="eq">\[ r_M = \sigma\left(k(z_M - \tau)\right), \qquad (10) \]</div>
-          <div class="eq">\[ c_M = w_M r_M. \qquad (11) \]</div>
-          <p>Finally, the weighted restoration and suppression terms are applied to the IAB-adjusted audio-visual logits:</p>
+          <p><b>Selective Cross-Modal Correction (SCMC).</b> SCMC separately restores target-modality evidence
+            (\(\Delta^{+}_{M}\)) and suppresses non-target-modality influence (\(\Delta^{-}_{M}\)). Each correction is weighted
+            by \(c_M = w_M r_M\), which combines instruction-conditioned modality relevance \(w_M\) and branch confidence
+            \(r_M\), and is applied to the IAB-adjusted audio-visual logits:</p>
           <div class="eq">\[ \begin{aligned} \mathrm{logit}_{\mathrm{SCMC}}(y_t) = {}& \mathrm{logit}_{vaq}(y_t) \\
             &+ \underbrace{c_a\left(\alpha_{\mathrm{res}}\Delta^{+}_{a}(y_t) - \alpha_{\mathrm{sup}}\Delta^{-}_{a}(y_t)\right)}_{\text{Audio Correction}} \\
             &+ \underbrace{c_v\left(\beta_{\mathrm{res}}\Delta^{+}_{v}(y_t) - \beta_{\mathrm{sup}}\Delta^{-}_{v}(y_t)\right)}_{\text{Visual Correction}}. \end{aligned} \qquad (12) \]</div>
