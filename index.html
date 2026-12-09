@@ -26,9 +26,13 @@
   <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="static/js/fontawesome.all.min.js"></script>
   <script defer src="static/js/index.js"></script>
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 
   <style>
-    .figure-img { width: 100%; margin: 0 auto; }
+    .figure-img { display: block; width: 100%; margin: 0 auto; }
     .figure-img.is-80 { max-width: 80%; }
     .figure-img.is-65 { max-width: 65%; }
     .figure-caption { font-size: 0.95rem; color: #4a4a4a; margin-top: 1rem; text-align: justify; }
@@ -42,9 +46,7 @@
     .results-table tr.group-start td { border-top: 2px solid #dbdbdb; }
     .table-caption { font-size: 0.95rem; color: #4a4a4a; margin-top: 0.75rem; text-align: justify; }
     .component-box { border-left: 4px solid #2563eb; padding: 0.25rem 0 0.25rem 1rem; margin-bottom: 1.25rem; }
-    .eq { font-family: "Times New Roman", Times, serif; font-size: 1.1rem; text-align: center; margin: 0.5rem 0 0; overflow-x: auto; white-space: nowrap; }
-    .stat-num { font-size: 2.2rem; font-weight: 800; color: #2563eb; line-height: 1.1; }
-    .stat-label { color: #4a4a4a; font-size: 0.95rem; }
+    .eq { overflow-x: auto; overflow-y: hidden; margin: 0.25rem 0 0.75rem; }
     #bibtex-code { white-space: pre-wrap; word-break: break-word; }
     @media (max-width: 768px) { .figure-img.is-80, .figure-img.is-65 { max-width: 100%; } }
   </style>
@@ -193,17 +195,34 @@
       <h2 class="title is-3 has-text-centered">Method</h2>
       <div class="content">
         <div class="component-box">
-          <p><b>Inter-Modality Attention Balancing (IAB).</b> In selected layers, IAB adds the same shift to every visual key,
-            pointing from the mean visual key toward the mean audio key. Attention moves from video toward audio, while the
-            ordering among visual tokens stays the same.</p>
-          <p class="eq"><i>K</i>&prime;<sub><i>V</i></sub> = <i>K<sub>V</sub></i> + <i>&gamma;</i> (<i>K&#772;<sub>A</sub></i> &minus; <i>K&#772;<sub>V</sub></i>)</p>
+          <p><b>Inter-Modality Attention Balancing (IAB).</b> At layer \(l\), IAB derives an inter-modality shift from the
+            difference between the token-averaged audio and visual keys, where \(\bar{\mathbf{K}}^{(l)}_{A}\) and
+            \(\bar{\mathbf{K}}^{(l)}_{V}\) are the audio and visual keys averaged over their modality tokens and \(d\) is the
+            key dimension. The shift is applied uniformly to all visual keys, with \(\gamma\) controlling the intervention
+            strength. This changes attention to the visual modality without changing the relative ordering among visual
+            tokens.</p>
+          <div class="eq">\[ \Delta\mathbf{K}^{(l)} = \bar{\mathbf{K}}^{(l)}_{A} - \bar{\mathbf{K}}^{(l)}_{V} \in \mathbb{R}^{1\times d}, \qquad (5) \]</div>
+          <div class="eq">\[ \mathbf{K}^{(l)\prime}_{V} = \mathbf{K}^{(l)}_{V} + \gamma\,\Delta\mathbf{K}^{(l)}, \qquad (6) \]</div>
         </div>
         <div class="component-box">
-          <p><b>Selective Cross-Modal Correction (SCMC).</b> SCMC compares the audio-visual, video-only, audio-only, and
-            text-only branches during decoding. It restores evidence from the modality the instruction asks about
-            (&Delta;<sup>+</sup>) and suppresses interference from the other (&Delta;<sup>&minus;</sup>), scaled by modality
-            relevance <i>w<sub>M</sub></i> and branch confidence <i>r<sub>M</sub></i>.</p>
-          <p class="eq">logit<sub>SCMC</sub> = logit<sub><i>vaq</i></sub> + &Sigma;<sub><i>M</i></sub> <i>w<sub>M</sub> r<sub>M</sub></i> (<i>&lambda;</i><sub>res</sub>&Delta;<sup>+</sup><sub><i>M</i></sub> &minus; <i>&lambda;</i><sub>sup</sub>&Delta;<sup>&minus;</sup><sub><i>M</i></sub>)</p>
+          <p><b>Selective Cross-Modal Correction (SCMC).</b> SCMC separately restores target-modality evidence and suppresses
+            non-target-modality influence with the restoration and suppression terms:</p>
+          <div class="eq">\[ \Delta^{+}_{M}(y_t) = \max\left(0,\, \delta^{\mathrm{target}}_{M}(y_t)\right), \qquad (7) \]</div>
+          <div class="eq">\[ \Delta^{-}_{M}(y_t) = \max\left(0,\, \delta^{\text{non-target}}_{M}(y_t)\right). \qquad (8) \]</div>
+          <p>The correction strength combines instruction-conditioned modality relevance \(w_M\) with branch confidence
+            \(r_M\). Let \(\ell^{[1]}_{M} \ge \ell^{[2]}_{M}\) be the two largest next-token logits of the modality-specific
+            branch. The prediction margin is mapped to a confidence factor, where \(\tau\) is the confidence threshold, \(k\)
+            controls the transition sharpness, and \(\sigma(\cdot)\) is the sigmoid function:</p>
+          <div class="eq">\[ z_M = \ell^{[1]}_{M} - \ell^{[2]}_{M}. \qquad (9) \]</div>
+          <div class="eq">\[ r_M = \sigma\left(k(z_M - \tau)\right), \qquad (10) \]</div>
+          <div class="eq">\[ c_M = w_M r_M. \qquad (11) \]</div>
+          <p>Finally, the weighted restoration and suppression terms are applied to the IAB-adjusted audio-visual logits:</p>
+          <div class="eq">\[ \begin{aligned} \mathrm{logit}_{\mathrm{SCMC}}(y_t) = {}& \mathrm{logit}_{vaq}(y_t) \\
+            &+ \underbrace{c_a\left(\alpha_{\mathrm{res}}\Delta^{+}_{a}(y_t) - \alpha_{\mathrm{sup}}\Delta^{-}_{a}(y_t)\right)}_{\text{Audio Correction}} \\
+            &+ \underbrace{c_v\left(\beta_{\mathrm{res}}\Delta^{+}_{v}(y_t) - \beta_{\mathrm{sup}}\Delta^{-}_{v}(y_t)\right)}_{\text{Visual Correction}}. \end{aligned} \qquad (12) \]</div>
+          <p>Here, \(\alpha_{\mathrm{res}}\) and \(\alpha_{\mathrm{sup}}\) control the restoration and suppression strengths
+            of the audio correction, while \(\beta_{\mathrm{res}}\) and \(\beta_{\mathrm{sup}}\) play the corresponding roles
+            for the visual correction.</p>
         </div>
       </div>
     </div>
@@ -213,13 +232,6 @@
   <section class="section">
     <div class="container is-max-desktop">
       <h2 class="title is-3 has-text-centered">Results</h2>
-
-      <div class="columns is-mobile has-text-centered" style="margin-bottom: 1.5rem;">
-        <div class="column"><div class="stat-num">+10.69 pp</div><div class="stat-label">MMA-Bench accuracy</div></div>
-        <div class="column"><div class="stat-num">+3.37 pp</div><div class="stat-label">AVHBench QA accuracy</div></div>
-        <div class="column"><div class="stat-num">+0.39</div><div class="stat-label">AVHBench captioning (GAVIE-A)</div></div>
-      </div>
-      <p class="has-text-centered" style="color:#4a4a4a; margin-top:-1rem; margin-bottom:2rem;">Average gain over the base models across VideoLLaMA2-AV and video-SALMONN2+.</p>
 
       <div class="results-table">
         <table class="table is-hoverable">
