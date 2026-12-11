@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs</title>
+  <title>When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs</title>
   <meta name="description" content="ABC (Attention Balancing and Cross-Modal Correction) is a training-free decoding framework that mitigates cross-modal hallucination in audio-visual LLMs. AAAI 2027.">
   <meta name="keywords" content="audio-visual LLM, cross-modal hallucination, visual dominance, contrastive decoding, training-free, MMA-Bench, AVHBench">
   <meta name="author" content="Jung-Yeon Lee, Jae-Ho Lee, Gyeong-Moon Park">
 
   <meta property="og:type" content="article">
   <meta property="og:title" content="When Seeing Overrides Hearing (ABC, AAAI 2027)">
-  <meta property="og:description" content="Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs">
+  <meta property="og:description" content="Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs">
   <meta property="og:image" content="static/images/method.png">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -47,6 +47,8 @@
     .table-caption { font-size: 0.95rem; color: #4a4a4a; margin-top: 0.75rem; text-align: justify; }
     .component-box { border-left: 4px solid #2563eb; padding: 0.25rem 0 0.25rem 1rem; margin-bottom: 1.25rem; }
     .eq { overflow-x: auto; overflow-y: hidden; margin: 0.25rem 0 0.75rem; }
+    .link-block.is-disabled { cursor: not-allowed; }
+    .link-block.is-disabled .button { background: #b5b5b5 !important; color: #fff !important; box-shadow: none; pointer-events: none; }
     .lab-footer { padding: 3.5rem 1.5rem 4.5rem; text-align: center; }
     .lab-footer .lab { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; color: #17171c; }
     .lab-footer .lab img { width: 44px; height: 44px; transition: transform .2s; }
@@ -71,7 +73,7 @@
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs</h1>
+            <h1 class="title is-1 publication-title">When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs</h1>
 
             <div class="is-size-5 publication-authors">
               <span class="author-block"><a href="https://vgi.korea.ac.kr/html/members/profile.html?id=jylee" target="_blank">Jung-Yeon Lee</a><sup>1</sup>,</span>
@@ -90,15 +92,15 @@
             <div class="column has-text-centered">
               <div class="publication-links">
                 <!-- TODO: paper link -->
-                <span class="link-block">
-                  <a href="#" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                <span class="link-block is-disabled" title="Coming soon">
+                  <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" tabindex="-1">
                     <span class="icon"><i class="fas fa-file-pdf"></i></span>
                     <span>Paper</span>
                   </a>
                 </span>
                 <!-- TODO: arXiv link -->
-                <span class="link-block">
-                  <a href="#" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                <span class="link-block is-disabled" title="Coming soon">
+                  <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" tabindex="-1">
                     <span class="icon"><i class="ai ai-arxiv"></i></span>
                     <span>arXiv</span>
                   </a>
